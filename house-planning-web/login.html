@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Chcaracter encoding -
+     ->
+    <meta charset="UTF-8">
+
+    <!-- Responsive website settings -->
+    <meta name="vie
+    wport" content="width=d  evice-width, initial-scale=1.0">
+
+    <!-- Website description -->
+    <meta name="description" content="Find your ideal home for rent or purchase.">
+
+    <!-- Website title -->
+    <title>House Planning Platform</title>
+
+    <!-- Connect external CSS -->
+    <link rel="stylesheet" href="login.style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header class="main-header">
+
+        <div class="logo">
+            <h1>HomeFinder</h1>
+        </div>
+
+        <!-- Navigation menu -->
+        <nav class="naviga
+        tion">
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- User account actions
+         = -->
+        <div class="header-actions">
+
+            <a href="#login">Login</a>
+
+            <a href="#register">Create Account</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN WEBSITE CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+
+            <div classg="hero-content">
+
+                <h2>Find a Place You Can Call Home</h2>
+
+                <p>
+                    Discover houses`````````````````````````````````````````````,`` apart`ments and propert`````````````````````````````````ies
+                    available for rent or purchase.
+                    Your next home starts here.
+                </p>
+
+                <a href="#search" class="hero-button">
+                    Explore Properties
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPERTY SEARCH SECTION -->
+        <section id="search" class="search-section">
+
+            <h2>Find Your Perfect Property</h2>
+
+            <p>
+                Search through available properties
+                using your preferred requirements.
+            </p>
+
+            <form id="property-search-form">
+
+                 
+<!-- Water availability -->
+<div class="form-group">
+    <label for="water">Water Availability:</label>
+
+    <select id="water" name="water">
+        <option value="">Any</option>
+        <option value="yes">Available</option>
+        <option value="no">Not Available</option>
+    </select>
+</div>
+
+<!-- Parking availability -->
+<div class="form-group">
+    <label for="parking">Parking:</label>
+
+    <select id="parking" name="parking">
+        <option value="">Any</option>
+        <option value="yes">Available</option>
+        <option value="no">Not Available</option>
+    </select>
+</div>
+
+<!-- Security availability -->
+<div class="form-group">
+    <label for="security">Security:</label>
+
+    <select id="security" name="security">
+        <option value="">Any</option>
+        <option value="yes">Available</option>
+        <option value="no">Not Available</option>
+    </select>
+</div>
+
+                <div class="form-group">
+
+                    <label for="property-purpose">
+                        Looking to:
+                    </label>
+
+                    <select id="property-purpose" name="purpose">
+
+                        <option value="">Select Purpose</option>
+
+                        <option value="rent">Rent a House</option>
+
+                        <option value="buy">Buy a House</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Location -->
+                <div class="form-group">
+
+                    <label for="location">
+                        Preferred Location:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        name="location"
+                        placeholder="Enter location"
+                    >
+
+                </div>
+
+
+                <!-- Property type -->
+                <div class="form-group">
+
+                    <label for="property-type">
+                        Property Type:
+                    </label>
+
+                    <select id="property-type" name="property-type">
+
+                        <option value="">All Property Types</option>
+
+                        <option value="apartment">Apartment</option>
+
+                        <option value="bedsitter">Bedsitter</option>
+
+                        <option value="bungalow">Bungalow</option>
+
+                        <option value="maisonette">Maisonette</option>
+
+                        <option value="townhouse">Townhouse</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Number of bedrooms -->
+                <div class="form-group">
+
+                    <label for="bedrooms">
+                        Number of Bedrooms:
+                    </label>
+
+                    <select id="bedrooms" name="bedrooms">
+
+                        <option value="">Any</option>
+
+                        <option value="1">1 Bedroom</option>
+
+                        <option value="2">2 Bedrooms</option>
+
+                        <option value="3">3 Bedrooms</option>
+
+                        <option value="4">4 Bedrooms</option>
+
+                        <option value="5">5+ Bedrooms</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Budget -->
+                <div class="form-group">
+
+                    <label for="budget">
+                        Maximum Budget (KSh):
+                    </label>
+
+                    <input
+                        type="number"
+                        id="budget"
+                        name="budget"
+                        placeholder="Enter your budget"
+                        min="0"
+                    >
+
+                </dv>
+
+
+                <!-- Search button -->
+                <button type="submit">
+                    Search Properties
+                </button>
+
+           
+<!-- PROPERTY SEARCH RESULTS -->
+<div id="search-results" class="search-results">
+
+    <h3>Available Properties</h3>
+
+    <p id="results-message">
+        Search to discover available properties.
+    </p>
+
+    <div id="results-container">
+        <!-- JavaScript will display properties here -->
+    </div>
+
+</div>
+ 
+            </form>
+
+        </section>
+
+
+        <!-- PROPERTY CATEGORIES -->
+        <section id="categories" class="categories-section">
+
+            <h2>Explore Property Categories</h2>
+
+            <p>Choose the type of property you are interested in.</p>
+
+            <div class="category-container">
+
+                <article class="category-card">
+
+                    <h3>Apartments</h3>
+
+                    <p>
+                        Explore modern apartments
+                        available in different locations.
+                    </p>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <h3>Bedsitters</h3>
+
+                    <p>
+                        Find affordable and comfortable
+                        bedsitter options.
+                    </p>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <h3>Family Houses</h3>
+
+                    <p>
+                        Discover spacious houses
+                        suitable for families.
+                    </p>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <h3>Luxury Properties</h3>
+
+                    <p>
+                        Explore premium properties
+                        available for rent or purchase.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PROPERTIES -->
+        <section id="properties" class="featured-section">
+
+            <h2>Featured Properties</h2>
+
+            <p>
+                Explore some of the properties
+                available on our platform.
+            </p>
+
+            <div class="property-container">
+
+                <article class="property-card">
+
+                    <div class="property-image">
+                        <img
+                            src="assets/images/property-one.jpg"
+                            alt="Modern one bedroom apartment"
+                        >
+                    </div>
+
+                    <div class="property-details">
+
+                        <h3>Modern One Bedroom Apartment</h3>
+
+                        <p>Location: Juja, Kiambu</p>
+
+                        <p>Bedrooms: 1</p>
+
+                        <p>Price: KSh 15,000 per month</p>
+
+                        <p>Availability: Example listing</p>
+
+                        <a href="#contact">View Property</a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="property-card">
+
+                    <div class="property-image">
+
+                        <img
+                            src="assets/images/property-two.jpg"
+                            alt="Spacious family house"
+                        >
+
+                    </div>
+
+                    <div class="property-details">
+
+                        <h3>Spacious Family House</h3>
+
+                        <p>Location: Nairobi</p>
+
+                        <p>Bedrooms: 3</p>
+
+                        <p>Price: KSh 8,500,000</p>
+
+                        <p>Availability: Example listing</p>
+
+                        <a href="#contact">View Property</a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section id="about" class="how-it-works">
+
+            <h2>How Our Platform Works</h2>
+
+            <div class="steps-container">
+
+                <article class="step">
+
+                    <h3>Step 1: Search</h3>
+
+                    <p>
+                        Enter your preferred location,
+                        budget and property requirements.
+                    </p>
+
+                </article>
+
+
+                <article class="step">
+
+                    <h3>Step 2: Compare</h3>
+
+                    <p>
+                        Browse available properties
+                        and compare their features.
+                    </p>
+
+                </article>
+
+
+                <article class="step">
+
+                    <h3>Step 3: Connect</h3>
+
+                    <p>
+                        Contact the property owner
+                        or authorised agent.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="benefits-section">
+
+            <h2>Why Choose Our Platform?</h2>
+
+            <ul>
+
+                <li>Easy property searching</li>
+
+                <li>Flexible property filters</li>
+
+                <li>Rental and purchase listings</li>
+
+                <li>Multiple property categories</li>
+
+                <li>Convenient property comparisons</li>
+
+                <li>Access to property information</li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+
+            <h2>Your Next Home Is Waiting</h2>
+
+            <p>
+                Start exploring properties and find
+                a place that meets your needs.
+            </p>
+
+            <a href="#search">Start Searching</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER SECTION -->
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <h2>HomeFinder</h2>
+
+            <p>
+                Making property discovery easier
+                for everyone.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+
+                <a href="#properties">Properties</a>
+
+                <a href="#about">About Us</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>
+                &copy; 2026 HomeFinder.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- CONNECT JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

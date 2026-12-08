@@ -1,0 +1,579 @@
+
+
+
+/* =====================================
+   1. GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #173b57;
+    --secondary-color: #2f7890;
+    --accent-color: #e9a64b;
+    --background-color: #f5f7fa;
+    --white-color: #ffffff;
+    --text-color: #263746;
+    --muted-color: #718096;
+    --border-color: #dce3e9;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+
+/* =====================================
+   2. HEADER AND NAVIGATION
+===================================== */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: var(--white-color);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo h1 {
+    color: var(--primary-color);
+    font-size: 25px;
+}
+
+.navigation ul {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: var(--secondary-color);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-actions a {
+    padding: 10px 17px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.header-actions a:last-child {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero-section {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(
+            rgba(15, 40, 58, 0.75),
+            rgba(15, 40, 58, 0.75)
+        ),
+        url("assets/images/hero-house.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-color: var(--primary-color);
+}
+
+.hero-content {
+    max-width: 750px;
+    color: var(--white-color);
+}
+
+.hero-content h2 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: var(--accent-color);
+    color: #172b3a;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: var(--white-color);
+}
+
+
+/* =====================================
+   4. SEARCH SECTION
+===================================== */
+
+.search-section {
+    width: 86%;
+    margin: -45px auto 70px;
+    position: relative;
+    background-color: var(--white-color);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.search-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.search-section > p {
+    color: var(--muted-color);
+    margin-bottom: 25px;
+}
+
+#property-search-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: var(--white-color);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+#property-search-form button {
+    border: none;
+    padding: 14px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: end;
+}
+
+#property-search-form button:hover {
+    background-color: var(--secondary-color);
+}
+
+
+/* =====================================
+   5. SECTION HEADINGS
+===================================== */
+
+.categories-section,
+
+featured-section,
+.how-it-works,
+.benefits-section {
+    width: 86%;
+    margin: 70px auto;
+}
+
+.categories-section h2,
+.featured-section h2,
+.how-it-works h2,
+.benefits-section h2 {
+    color: var(--primary-color);
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.categories-section > p,
+.featured-section > p {
+    color: var(--muted-color);
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   6. PROPERTY CATEGORIES
+===================================== */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background-color: var(--white-color);
+    padding: 30px 22px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.category-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   7. FEATURED PROPERTY CARDS
+===================================== */
+
+.property-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.property-card {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: box-shadow 0.3s;
+}
+
+.property-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.property-image {
+    height: 230px;
+    background-color: #dce5eb;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.property-details {
+    padding: 22px;
+}
+
+.property-details h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.property-details p {
+    color: var(--muted-color);
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.property-details a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 5px;
+}
+
+
+/* =====================================
+   8. HOW IT WORKSSS
+===================================== */
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.step {
+    padding: 28px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    border-left: 4px solid var(--accent-color);
+}
+
+.step h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.step p {
+    color: var(--muted-color);
+}
+
+
+/* =====================================
+   9. BENEFITS SECTION
+===================================== */
+
+.benefits-section {
+    background-color: #eaf0f4;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.benefits-section ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.benefits-section li {
+    padding: 12px;
+    background-color: var(--white-color);
+    border-radius: 6px;
+}
+
+
+/* =====================================
+   10. CALL TO ACTION
+===================================== */
+
+.cta-section {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.cta-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+}
+
+.cta-section a {
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: var(--accent-color);
+    color: #172b3a;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   11. FOOTER
+===================================== */
+
+.main-footer {
+    background-color: #102b40;
+    color: var(--white-color);
+    padding: 45px 7% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.footer-content h2,
+.footer-content h3 {
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    color: #c5d0d8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a:hover {
+    color: var(--accent-color);
+}
+
+.copyright {
+    border-top: 1px solid #405568;
+    padding-top: 20px;
+    text-align: center;
+    color: #c5d0d8;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   12. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .main-header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #property-search-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .main-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navigation ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header-actions {
+        flex-wrap: wrap;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    #property-search-form {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        width: 92%;
+        padding: 22px;
+    }
+
+    .category-container,
+    .property-container,
+    .steps-container {
+        grid-template-columns: 1fr;
+    }
+
+    .categories-section,
+    .featured-section,
+    .how-it-works,
+    .benefits-section {
+        width: 92%;
+    }
+
+    .benefits-section ul {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
+/* SEARCH RESULTS */
+
+.search-results {
+    margin-top: 35px;
+}
+
+.search-results h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+#results-message {
+    color: var(--muted-color);
+    margin-bottom: 20px;
+}
+
+#results-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+#results-container .property-card {
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    #results-container {
+        grid-template-columns: 1fr;
+    }
+}
+
